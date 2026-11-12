@@ -48,6 +48,27 @@ Standalone reference for `Math`: the four quick-reference methods with exact sig
 
 ---
 
+### 7. 2D Arrays: Bounds, Order & Traversal
+`grid.length` vs `grid[0].length`, the empty-array exception, row-major vs column-major, four patterns you get asked to write, neighbour loops with four-sided guards, aliasing, and a trap table:
+- 📄 **PDF**: **[2d-arrays.pdf](./2d-arrays.pdf)** (Print-ready)
+- 📝 **Markdown**: **[2d-arrays.md](./2d-arrays.md)** (Raw / GitHub Markdown)
+
+---
+
+### 8. ArrayList: Index Shifts & Safe Mutation
+The index map for every method, the forward-removal bug with both safe fixes, `remove(int)` vs `remove(Object)`, what enhanced `for` cannot do, aliasing vs copying, four patterns, and a trap table:
+- 📄 **PDF**: **[arraylist.pdf](./arraylist.pdf)** (Print-ready)
+- 📝 **Markdown**: **[arraylist.md](./arraylist.md)** (Raw / GitHub Markdown)
+
+---
+
+### 9. Reading Text Files (one-page note)
+`File` + `Scanner` template, the six things that bite (including `nextLine()` returning an empty string after `nextInt()`), and what the reference lists versus what the framework excludes. Short on purpose: no FRQ type asks you to write this:
+- 📄 **PDF**: **[reading-files-note.pdf](./reading-files-note.pdf)** (Print-ready)
+- 📝 **Markdown**: **[reading-files-note.md](./reading-files-note.md)** (Raw / GitHub Markdown)
+
+---
+
 ## 🚀 Quick Exam Tips
 1. **Static vs. Non-Static**: `static` belongs to the Class (1 shared copy); non-static belongs to individual object instances created with `new`.
 2. **Syntax Differences**:
