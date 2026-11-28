@@ -133,6 +133,8 @@ public SavingsAccount(String owner, double balance, double rate) {
 
 ## 8. `extends`: Inheritance
 
+> **Scope note (2026 framework):** inheritance is *enrichment* now, not required content — the CED carries an exclusion statement for designing and implementing inheritance relationships. Worth knowing for class time, not worth prioritising for the exam.
+
 - A subclass inherits `public` and `protected` members; it does **not** inherit constructors or `private` members.
 - Java allows exactly one superclass per class.
 - A subclass constructor must reach a superclass constructor: explicitly with `super(...)`, or implicitly with a no-arg `super()` that must exist.

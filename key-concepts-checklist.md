@@ -44,7 +44,9 @@ public class Student {
 
 ---
 
-## [ ] 2. Inheritance & Polymorphism
+## [ ] 2. Inheritance & Polymorphism *(enrichment — excluded from the 2026 exam)*
+
+> **Scope note (2026 framework):** inheritance is *enrichment* now, not required content — the CED carries an exclusion statement for designing and implementing inheritance relationships. Worth knowing for class time, not worth prioritising for the exam.
 
 ### 🔑 Core Rules
 - **`extends`**: A subclass inherits all public and protected methods/fields from its superclass.

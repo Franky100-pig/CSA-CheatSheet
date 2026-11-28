@@ -2,6 +2,8 @@
 
 Each topic contains both the **Markdown (`.md`)** source and its exact matching **PDF (`.pdf`)** for easy downloading and printing:
 
+> **2026 framework note:** inheritance (`extends` / `super`) is *enrichment* in the current course description, not required content — the framework carries an exclusion statement for designing and implementing inheritance. The exam instead added `File` / `Scanner`, `String.split`, `Integer.parseInt` / `Double.parseDouble`, and data ethics. Anything marked *enrichment* below is worth class time, not exam priority.
+
 ---
 
 ## 📑 Documents & Direct Downloads
@@ -66,6 +68,20 @@ The index map for every method, the forward-removal bug with both safe fixes, `r
 `File` + `Scanner` template, the six things that bite (including `nextLine()` returning an empty string after `nextInt()`), and what the reference lists versus what the framework excludes. Short on purpose: no FRQ type asks you to write this:
 - 📄 **PDF**: **[reading-files-note.pdf](./reading-files-note.pdf)** (Print-ready)
 - 📝 **Markdown**: **[reading-files-note.md](./reading-files-note.md)** (Raw / GitHub Markdown)
+
+---
+
+### 10. String Methods: Bounds, Returns & Immutability
+The reference's String methods with exact return types, what is *not* printed on it (`charAt`, `toUpperCase`, ...), the three ways `substring` throws, `indexOf` returning `-1`, `compareTo` as a sign, `split` returning an array, `char + char` arithmetic, and four write-up patterns:
+- 📄 **PDF**: **[string-methods.pdf](./string-methods.pdf)** (Print-ready)
+- 📝 **Markdown**: **[string-methods.md](./string-methods.md)** (Raw / GitHub Markdown)
+
+---
+
+### 11. Tracing Traps: Reading Code Without Guessing
+Loop iteration counts, the counter's value after the loop, nested and triangular loops, short-circuited side effects, integer division and cast placement, aliasing, recursion traced in both directions, `switch` fall-through, and a paper-tracing method:
+- 📄 **PDF**: **[tracing-traps.pdf](./tracing-traps.pdf)** (Print-ready)
+- 📝 **Markdown**: **[tracing-traps.md](./tracing-traps.md)** (Raw / GitHub Markdown)
 
 ---
 

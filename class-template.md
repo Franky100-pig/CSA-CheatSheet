@@ -104,6 +104,8 @@ public class BankAccount {
 
 ## 5. Variation A: Subclass With `super()`
 
+> **Scope note (2026 framework):** inheritance is *enrichment* now, not required content — the CED carries an exclusion statement for designing and implementing inheritance relationships. Worth knowing for class time, not worth prioritising for the exam.
+
 ```java
 public class SavingsAccount extends BankAccount {
     private double interestRate;
