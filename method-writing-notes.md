@@ -165,6 +165,8 @@ public static void doubleAll(int[] arr) {
 
 ## 7. Recursive Method Notes
 
+> **Scope note (2026 framework):** writing recursive code is outside the exam scope — only tracing is tested. Keep these notes for class work.
+
 - Write the **base case first**, then assume the recursive call already works.
 - Verify the argument actually shrinks toward the base case (`n - 1`, `s.substring(1)`, `arr.length - 1`). A call that does not shrink is infinite recursion -> `StackOverflowError`.
 - Decide whether you **combine** the result (`return n + rec(n - 1)`) or **return it directly** (`return rec(n - 1)`); mixing them up turns a sum into a single step.
@@ -245,13 +247,6 @@ Math.pow(5 / 2.0, 2) // 6.25 — one double operand fixes it
 | `list.remove(i)` vs `list.remove(obj)` | element / `boolean` | With an `Integer` list, `remove(2)` removes the *index*; remove by object needs a cast |
 | `Integer.parseInt(s)` *(extra)* | `int` | Throws `NumberFormatException` on non-numeric text |
 | `s.trim().toLowerCase()` | `String` | Chaining runs left to right; each call returns a **new** String (Strings are immutable) |
-
-### Four habits for any library call
-
-- Read the parameter list first (count and types), then the return type. Most wrong answers are a type mismatch, not a logic error.
-- Static library methods are called on the **class**: `Math.pow(...)`, never `myMath.pow(...)` — you cannot `new Math()`.
-- Cast the whole expression, not the first token.
-- Check `-1`, `0`, or `null` before using a returned value as an index or a divisor.
 
 ---
 

@@ -131,6 +131,8 @@ x = 100;              // a[1] is still 2
 
 ## 8. Recursion: Trace the Two Directions
 
+> Recursion is **trace-only** on the exam: you are never asked to write a recursive method, only to determine the result of calling one.
+
 ```java
 public static void f(int n) {
     if (n == 0) return;      // base case

@@ -85,6 +85,27 @@ Loop iteration counts, the counter's value after the loop, nested and triangular
 
 ---
 
+### 12. Sorting & Searching: Step-by-Step Traces
+The five algorithms in scope (and the ones that never appear), a worked binary-search trace table, per-pass traces for selection and insertion sort, merge-sort levels, a side-by-side comparison of swaps/shifts and complexities, and the counting traps:
+- 📄 **PDF**: **[sorting-searching.pdf](./sorting-searching.pdf)** (Print-ready)
+- 📝 **Markdown**: **[sorting-searching.md](./sorting-searching.md)** (Raw / GitHub Markdown)
+
+---
+
+### 13. Ethics & Data Sets: Privacy, Bias, Quality
+The four ideas from Topics 4.1–4.2, a scenario → concern matching table, the data-set analysis workflow, how the multiple-choice options are usually worded, and a six-question self-test with answers:
+- 📄 **PDF**: **[ethics-datasets.pdf](./ethics-datasets.pdf)** (Print-ready)
+- 📝 **Markdown**: **[ethics-datasets.md](./ethics-datasets.md)** (Raw / GitHub Markdown)
+
+---
+
+### 14. Wrapper Classes: Autoboxing & the Integer Traps
+Why `ArrayList<Integer>` needs objects, the autoboxing/unboxing rules, what the reference gives you, and the four traps: `==` on two `Integer`s, `null` unboxing, silent overflow, and `remove` ambiguity:
+- 📄 **PDF**: **[wrapper-classes.pdf](./wrapper-classes.pdf)** (Print-ready)
+- 📝 **Markdown**: **[wrapper-classes.md](./wrapper-classes.md)** (Raw / GitHub Markdown)
+
+---
+
 ## 🚀 Quick Exam Tips
 1. **Static vs. Non-Static**: `static` belongs to the Class (1 shared copy); non-static belongs to individual object instances created with `new`.
 2. **Syntax Differences**:
