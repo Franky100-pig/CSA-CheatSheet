@@ -106,6 +106,13 @@ Why `ArrayList<Integer>` needs objects, the autoboxing/unboxing rules, what the 
 
 ---
 
+### 15. FRQ Strategy: Four Questions, 90 Minutes
+The structure of Section II, how the rubric awards points, seven rules that apply to every FRQ, a playbook per question (Q1 two parts, Q2 spec table → class, Q3 ArrayList, Q4 2D array), a time budget for the Bluebook editor, the twelve point-losers, and a pre-submit check:
+- 📄 **PDF**: **[frq-strategy.pdf](./frq-strategy.pdf)** (Print-ready)
+- 📝 **Markdown**: **[frq-strategy.md](./frq-strategy.md)** (Raw / GitHub Markdown)
+
+---
+
 ## 🚀 Quick Exam Tips
 1. **Static vs. Non-Static**: `static` belongs to the Class (1 shared copy); non-static belongs to individual object instances created with `new`.
 2. **Syntax Differences**:
